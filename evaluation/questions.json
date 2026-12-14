@@ -1,0 +1,1799 @@
+[
+ {
+  "id": "A001",
+  "type": "answerable",
+  "question": "In which year was Northwind Technologies founded?",
+  "gold_pages": [
+   1
+  ],
+  "expected": [
+   [
+    "2011"
+   ]
+  ]
+ },
+ {
+  "id": "A002",
+  "type": "answerable",
+  "question": "How many people does Northwind employ?",
+  "gold_pages": [
+   1
+  ],
+  "expected": [
+   [
+    "850"
+   ]
+  ]
+ },
+ {
+  "id": "A003",
+  "type": "answerable",
+  "question": "In which month is the handbook reviewed every year?",
+  "gold_pages": [
+   1
+  ],
+  "expected": [
+   [
+    "June"
+   ]
+  ]
+ },
+ {
+  "id": "A004",
+  "type": "answerable",
+  "question": "Where can employees send policy questions?",
+  "gold_pages": [
+   1
+  ],
+  "expected": [
+   [
+    "people-ops@northwind.example"
+   ]
+  ]
+ },
+ {
+  "id": "A005",
+  "type": "answerable",
+  "question": "Within how many working days must new employees complete orientation?",
+  "gold_pages": [
+   1
+  ],
+  "expected": [
+   [
+    "10 working days",
+    "ten working days"
+   ]
+  ]
+ },
+ {
+  "id": "A006",
+  "type": "answerable",
+  "question": "What are the standard working hours?",
+  "gold_pages": [
+   2
+  ],
+  "expected": [
+   [
+    "9:00",
+    "9 AM"
+   ]
+  ]
+ },
+ {
+  "id": "A007",
+  "type": "answerable",
+  "question": "How long is the lunch break?",
+  "gold_pages": [
+   2
+  ],
+  "expected": [
+   [
+    "45 minutes"
+   ]
+  ]
+ },
+ {
+  "id": "A008",
+  "type": "answerable",
+  "question": "What are the core hours?",
+  "gold_pages": [
+   2
+  ],
+  "expected": [
+   [
+    "11:00",
+    "11 AM"
+   ]
+  ]
+ },
+ {
+  "id": "A009",
+  "type": "answerable",
+  "question": "How many late arrivals in a month count as one half-day leave?",
+  "gold_pages": [
+   2
+  ],
+  "expected": [
+   [
+    "three",
+    "3 late",
+    "3 times"
+   ]
+  ]
+ },
+ {
+  "id": "A010",
+  "type": "answerable",
+  "question": "Within how many days must a compensatory day off for weekend overtime be taken?",
+  "gold_pages": [
+   2
+  ],
+  "expected": [
+   [
+    "30 days"
+   ]
+  ]
+ },
+ {
+  "id": "A011",
+  "type": "answerable",
+  "question": "How many days of paid annual leave does a full-time employee get per year?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "24 days",
+    "24 paid days"
+   ]
+  ]
+ },
+ {
+  "id": "A012",
+  "type": "answerable",
+  "question": "On which date is annual leave credited?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "1 April"
+   ]
+  ]
+ },
+ {
+  "id": "A013",
+  "type": "answerable",
+  "question": "How many unused leave days can be carried forward?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "8 days",
+    "8 unused",
+    "eight"
+   ]
+  ]
+ },
+ {
+  "id": "A014",
+  "type": "answerable",
+  "question": "On which date does leave above the carry-forward limit lapse?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "30 June"
+   ]
+  ]
+ },
+ {
+  "id": "A015",
+  "type": "answerable",
+  "question": "How far in advance must leave of more than 5 consecutive days be requested?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "14 days",
+    "fourteen"
+   ]
+  ]
+ },
+ {
+  "id": "A016",
+  "type": "answerable",
+  "question": "Within how many working days must a manager decide on a leave request?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "4 working days",
+    "four working days"
+   ]
+  ]
+ },
+ {
+  "id": "A017",
+  "type": "answerable",
+  "question": "How many unused leave days are encashed when an employee leaves?",
+  "gold_pages": [
+   3
+  ],
+  "expected": [
+   [
+    "10 days",
+    "ten days",
+    "10 unused"
+   ]
+  ]
+ },
+ {
+  "id": "A018",
+  "type": "answerable",
+  "question": "How many days of paid sick leave do employees get per year?",
+  "gold_pages": [
+   4
+  ],
+  "expected": [
+   [
+    "12 days",
+    "12 paid"
+   ]
+  ]
+ },
+ {
+  "id": "A019",
+  "type": "answerable",
+  "question": "From how many consecutive days of sick leave is a doctor's certificate required?",
+  "gold_pages": [
+   4
+  ],
+  "expected": [
+   [
+    "3 or more",
+    "three or more",
+    "3 consecutive",
+    "three consecutive",
+    "3 days",
+    "three days"
+   ]
+  ]
+ },
+ {
+  "id": "A020",
+  "type": "answerable",
+  "question": "By what time must sick leave be reported on the first day?",
+  "gold_pages": [
+   4
+  ],
+  "expected": [
+   [
+    "10:00",
+    "10 AM"
+   ]
+  ]
+ },
+ {
+  "id": "A021",
+  "type": "answerable",
+  "question": "How many days of extended medical leave at half pay can be taken for surgery?",
+  "gold_pages": [
+   4
+  ],
+  "expected": [
+   [
+    "30 days"
+   ]
+  ]
+ },
+ {
+  "id": "A022",
+  "type": "answerable",
+  "question": "How many free counselling sessions are available per year?",
+  "gold_pages": [
+   4
+  ],
+  "expected": [
+   [
+    "six",
+    "6 "
+   ]
+  ]
+ },
+ {
+  "id": "A023",
+  "type": "answerable",
+  "question": "How many weeks of paid maternity leave do mothers receive?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "26 weeks"
+   ]
+  ]
+ },
+ {
+  "id": "A024",
+  "type": "answerable",
+  "question": "How many days of paid paternity leave do fathers receive?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "15 days"
+   ]
+  ]
+ },
+ {
+  "id": "A025",
+  "type": "answerable",
+  "question": "Within how many months of the birth must paternity leave be taken?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "6 months",
+    "six months"
+   ]
+  ]
+ },
+ {
+  "id": "A026",
+  "type": "answerable",
+  "question": "How many weeks of paid leave do adoptive parents get?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "12 weeks"
+   ]
+  ]
+ },
+ {
+  "id": "A027",
+  "type": "answerable",
+  "question": "By how many weeks can maternity leave be extended with unpaid leave?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "8 weeks",
+    "eight weeks"
+   ]
+  ]
+ },
+ {
+  "id": "A028",
+  "type": "answerable",
+  "question": "For how long can employees returning from parental leave work a shorter week?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "3 months",
+    "three months"
+   ]
+  ]
+ },
+ {
+  "id": "A029",
+  "type": "answerable",
+  "question": "How much is the creche allowance per month?",
+  "gold_pages": [
+   5
+  ],
+  "expected": [
+   [
+    "6,000"
+   ]
+  ]
+ },
+ {
+  "id": "A030",
+  "type": "answerable",
+  "question": "How many public holidays does the company observe each year?",
+  "gold_pages": [
+   6
+  ],
+  "expected": [
+   [
+    "14"
+   ]
+  ]
+ },
+ {
+  "id": "A031",
+  "type": "answerable",
+  "question": "How many optional holidays may employees choose?",
+  "gold_pages": [
+   6
+  ],
+  "expected": [
+   [
+    "2 optional",
+    "two optional",
+    "two "
+   ]
+  ]
+ },
+ {
+  "id": "A032",
+  "type": "answerable",
+  "question": "By which date must optional holidays be chosen?",
+  "gold_pages": [
+   6
+  ],
+  "expected": [
+   [
+    "31 March"
+   ]
+  ]
+ },
+ {
+  "id": "A033",
+  "type": "answerable",
+  "question": "Between which dates is the office closed at the end of the year?",
+  "gold_pages": [
+   6
+  ],
+  "expected": [
+   [
+    "25 December"
+   ]
+  ]
+ },
+ {
+  "id": "A034",
+  "type": "answerable",
+  "question": "How much is the on-call allowance per holiday day?",
+  "gold_pages": [
+   6
+  ],
+  "expected": [
+   [
+    "2,500"
+   ]
+  ]
+ },
+ {
+  "id": "A035",
+  "type": "answerable",
+  "question": "Where are holiday calendars posted?",
+  "gold_pages": [
+   6
+  ],
+  "expected": [
+   [
+    "Northwind Hub"
+   ]
+  ]
+ },
+ {
+  "id": "A036",
+  "type": "answerable",
+  "question": "How many days per week may employees work remotely?",
+  "gold_pages": [
+   7
+  ],
+  "expected": [
+   [
+    "3 days",
+    "three days"
+   ]
+  ]
+ },
+ {
+  "id": "A037",
+  "type": "answerable",
+  "question": "By which day must remote days be entered in the HR portal?",
+  "gold_pages": [
+   7
+  ],
+  "expected": [
+   [
+    "Thursday"
+   ]
+  ]
+ },
+ {
+  "id": "A038",
+  "type": "answerable",
+  "question": "How much is the monthly internet allowance for remote workers?",
+  "gold_pages": [
+   7
+  ],
+  "expected": [
+   [
+    "1,000"
+   ]
+  ]
+ },
+ {
+  "id": "A039",
+  "type": "answerable",
+  "question": "For how many days per year may employees work from another city?",
+  "gold_pages": [
+   7
+  ],
+  "expected": [
+   [
+    "20 days",
+    "twenty"
+   ]
+  ]
+ },
+ {
+  "id": "A040",
+  "type": "answerable",
+  "question": "Whose approval is needed to work from another country?",
+  "gold_pages": [
+   7
+  ],
+  "expected": [
+   [
+    "legal team"
+   ]
+  ]
+ },
+ {
+  "id": "A041",
+  "type": "answerable",
+  "question": "Within how many days must expense claims be submitted?",
+  "gold_pages": [
+   8
+  ],
+  "expected": [
+   [
+    "45 days"
+   ]
+  ]
+ },
+ {
+  "id": "A042",
+  "type": "answerable",
+  "question": "Above what amount are original receipts required?",
+  "gold_pages": [
+   8
+  ],
+  "expected": [
+   [
+    "500"
+   ]
+  ]
+ },
+ {
+  "id": "A043",
+  "type": "answerable",
+  "question": "Above what amount do claims need department head approval?",
+  "gold_pages": [
+   8
+  ],
+  "expected": [
+   [
+    "15,000"
+   ]
+  ]
+ },
+ {
+  "id": "A044",
+  "type": "answerable",
+  "question": "When are approved expense claims paid?",
+  "gold_pages": [
+   8
+  ],
+  "expected": [
+   [
+    "next month",
+    "salary"
+   ]
+  ]
+ },
+ {
+  "id": "A045",
+  "type": "answerable",
+  "question": "What is the reimbursement limit for client meals per person?",
+  "gold_pages": [
+   8
+  ],
+  "expected": [
+   [
+    "1,800"
+   ]
+  ]
+ },
+ {
+  "id": "A046",
+  "type": "answerable",
+  "question": "How much of the mobile phone bill is reimbursed for sales employees?",
+  "gold_pages": [
+   8
+  ],
+  "expected": [
+   [
+    "600"
+   ]
+  ]
+ },
+ {
+  "id": "A047",
+  "type": "answerable",
+  "question": "Which class must domestic flights be booked in?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "economy"
+   ]
+  ]
+ },
+ {
+  "id": "A048",
+  "type": "answerable",
+  "question": "How many days before travel should flights be booked?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "7 days",
+    "seven days"
+   ]
+  ]
+ },
+ {
+  "id": "A049",
+  "type": "answerable",
+  "question": "What is the hotel limit per night in metro cities?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "6,500"
+   ]
+  ]
+ },
+ {
+  "id": "A050",
+  "type": "answerable",
+  "question": "What is the hotel limit per night in cities that are not metros?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "4,000"
+   ]
+  ]
+ },
+ {
+  "id": "A051",
+  "type": "answerable",
+  "question": "What is the daily meal allowance during travel?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "900"
+   ]
+  ]
+ },
+ {
+  "id": "A052",
+  "type": "answerable",
+  "question": "Which train class may employees use?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "2-tier",
+    "2 tier"
+   ]
+  ]
+ },
+ {
+  "id": "A053",
+  "type": "answerable",
+  "question": "How much per kilometre is paid for personal car use?",
+  "gold_pages": [
+   9
+  ],
+  "expected": [
+   [
+    "Rs. 9",
+    "9 per"
+   ]
+  ]
+ },
+ {
+  "id": "A054",
+  "type": "answerable",
+  "question": "Within how many working days does a new employee receive a laptop?",
+  "gold_pages": [
+   10
+  ],
+  "expected": [
+   [
+    "2 working days",
+    "two working days"
+   ]
+  ]
+ },
+ {
+  "id": "A055",
+  "type": "answerable",
+  "question": "After how many years are laptops replaced?",
+  "gold_pages": [
+   10
+  ],
+  "expected": [
+   [
+    "4 years",
+    "four years"
+   ]
+  ]
+ },
+ {
+  "id": "A056",
+  "type": "answerable",
+  "question": "Within how many hours must a lost device be reported?",
+  "gold_pages": [
+   10
+  ],
+  "expected": [
+   [
+    "24 hours"
+   ]
+  ]
+ },
+ {
+  "id": "A057",
+  "type": "answerable",
+  "question": "What is the extension of the IT helpdesk?",
+  "gold_pages": [
+   10
+  ],
+  "expected": [
+   [
+    "4400"
+   ]
+  ]
+ },
+ {
+  "id": "A058",
+  "type": "answerable",
+  "question": "How much can employees claim per year for work accessories?",
+  "gold_pages": [
+   10
+  ],
+  "expected": [
+   [
+    "3,000"
+   ]
+  ]
+ },
+ {
+  "id": "A059",
+  "type": "answerable",
+  "question": "What is the minimum password length?",
+  "gold_pages": [
+   11
+  ],
+  "expected": [
+   [
+    "14"
+   ]
+  ]
+ },
+ {
+  "id": "A060",
+  "type": "answerable",
+  "question": "How often must passwords be changed?",
+  "gold_pages": [
+   11
+  ],
+  "expected": [
+   [
+    "90 days"
+   ]
+  ]
+ },
+ {
+  "id": "A061",
+  "type": "answerable",
+  "question": "For which systems is multi-factor authentication required?",
+  "gold_pages": [
+   11
+  ],
+  "expected": [
+   [
+    "email",
+    "repository"
+   ]
+  ]
+ },
+ {
+  "id": "A062",
+  "type": "answerable",
+  "question": "How should phishing emails be reported?",
+  "gold_pages": [
+   11
+  ],
+  "expected": [
+   [
+    "Report Phishing"
+   ]
+  ]
+ },
+ {
+  "id": "A063",
+  "type": "answerable",
+  "question": "How often must security awareness training be completed?",
+  "gold_pages": [
+   11
+  ],
+  "expected": [
+   [
+    "12 months",
+    "every year",
+    "annual"
+   ]
+  ]
+ },
+ {
+  "id": "A064",
+  "type": "answerable",
+  "question": "Are USB storage devices allowed on company laptops?",
+  "gold_pages": [
+   11
+  ],
+  "expected": [
+   [
+    "blocked",
+    "not allowed",
+    "no"
+   ]
+  ]
+ },
+ {
+  "id": "A065",
+  "type": "answerable",
+  "question": "Above what value must gifts from clients be declared?",
+  "gold_pages": [
+   12
+  ],
+  "expected": [
+   [
+    "2,000"
+   ]
+  ]
+ },
+ {
+  "id": "A066",
+  "type": "answerable",
+  "question": "Within how many working days does the Internal Committee review harassment complaints?",
+  "gold_pages": [
+   12
+  ],
+  "expected": [
+   [
+    "10 working days",
+    "ten working days"
+   ]
+  ]
+ },
+ {
+  "id": "A067",
+  "type": "answerable",
+  "question": "What is the number of the ethics hotline?",
+  "gold_pages": [
+   12
+  ],
+  "expected": [
+   [
+    "1800-555-0142"
+   ]
+  ]
+ },
+ {
+  "id": "A068",
+  "type": "answerable",
+  "question": "In which months do performance reviews take place?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "April"
+   ]
+  ]
+ },
+ {
+  "id": "A069",
+  "type": "answerable",
+  "question": "What is the rating scale for performance reviews?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "1 to 5",
+    "1-5"
+   ]
+  ]
+ },
+ {
+  "id": "A070",
+  "type": "answerable",
+  "question": "How long is the improvement plan for employees rated below 2?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "60"
+   ]
+  ]
+ },
+ {
+  "id": "A071",
+  "type": "answerable",
+  "question": "How often do managers hold one-to-one meetings with team members?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "every month",
+    "monthly",
+    "once a month"
+   ]
+  ]
+ },
+ {
+  "id": "A072",
+  "type": "answerable",
+  "question": "In which cycle are promotions considered?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "October"
+   ]
+  ]
+ },
+ {
+  "id": "A073",
+  "type": "answerable",
+  "question": "How long must an employee be in the current role before promotion?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "12 months"
+   ]
+  ]
+ },
+ {
+  "id": "A074",
+  "type": "answerable",
+  "question": "Within how many days can an employee request a review of the rating?",
+  "gold_pages": [
+   13
+  ],
+  "expected": [
+   [
+    "7 days",
+    "seven days"
+   ]
+  ]
+ },
+ {
+  "id": "A075",
+  "type": "answerable",
+  "question": "When are salaries paid?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "last working day"
+   ]
+  ]
+ },
+ {
+  "id": "A076",
+  "type": "answerable",
+  "question": "In which month is the annual bonus paid?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "May"
+   ]
+  ]
+ },
+ {
+  "id": "A077",
+  "type": "answerable",
+  "question": "On which date do salary revisions take effect?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "1 July"
+   ]
+  ]
+ },
+ {
+  "id": "A078",
+  "type": "answerable",
+  "question": "How many months of service are needed to be eligible for the bonus?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "6 months",
+    "six months"
+   ]
+  ]
+ },
+ {
+  "id": "A079",
+  "type": "answerable",
+  "question": "How much is the referral bonus?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "25,000"
+   ]
+  ]
+ },
+ {
+  "id": "A080",
+  "type": "answerable",
+  "question": "From which day of the month are salary slips available?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "28"
+   ]
+  ]
+ },
+ {
+  "id": "A081",
+  "type": "answerable",
+  "question": "Within how many working days is a salary certificate issued?",
+  "gold_pages": [
+   14
+  ],
+  "expected": [
+   [
+    "3 working days",
+    "three working days"
+   ]
+  ]
+ },
+ {
+  "id": "A082",
+  "type": "answerable",
+  "question": "How much is the yearly learning budget per employee?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "40,000"
+   ]
+  ]
+ },
+ {
+  "id": "A083",
+  "type": "answerable",
+  "question": "How many hours of training must employees complete per year?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "24 hours"
+   ]
+  ]
+ },
+ {
+  "id": "A084",
+  "type": "answerable",
+  "question": "When are certification exam fees reimbursed?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "pass"
+   ]
+  ]
+ },
+ {
+  "id": "A085",
+  "type": "answerable",
+  "question": "Above what training value must an employee stay on afterwards?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "50,000"
+   ]
+  ]
+ },
+ {
+  "id": "A086",
+  "type": "answerable",
+  "question": "Which platform offers the online courses?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "Northwind Academy"
+   ]
+  ]
+ },
+ {
+  "id": "A087",
+  "type": "answerable",
+  "question": "For how long is a mentor assigned to new graduate hires?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "6 months",
+    "six months"
+   ]
+  ]
+ },
+ {
+  "id": "A088",
+  "type": "answerable",
+  "question": "How far in advance must conference attendance be approved?",
+  "gold_pages": [
+   15
+  ],
+  "expected": [
+   [
+    "30 days"
+   ]
+  ]
+ },
+ {
+  "id": "A089",
+  "type": "answerable",
+  "question": "Who is covered by the group health insurance?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "spouse",
+    "parents"
+   ]
+  ]
+ },
+ {
+  "id": "A090",
+  "type": "answerable",
+  "question": "What is the base health insurance cover per family?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "5,00,000",
+    "500,000",
+    "5 lakh"
+   ]
+  ]
+ },
+ {
+  "id": "A091",
+  "type": "answerable",
+  "question": "How much is the extra premium for adding parents?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "8,000"
+   ]
+  ]
+ },
+ {
+  "id": "A092",
+  "type": "answerable",
+  "question": "When does insurance cover start?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "first day"
+   ]
+  ]
+ },
+ {
+  "id": "A093",
+  "type": "answerable",
+  "question": "At how many network hospitals is cashless treatment available?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "4,000"
+   ]
+  ]
+ },
+ {
+  "id": "A094",
+  "type": "answerable",
+  "question": "Within how many days must non-network hospital claims be submitted?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "30 days"
+   ]
+  ]
+ },
+ {
+  "id": "A095",
+  "type": "answerable",
+  "question": "What is the maternity expense cover under the group policy?",
+  "gold_pages": [
+   16
+  ],
+  "expected": [
+   [
+    "75,000"
+   ]
+  ]
+ },
+ {
+  "id": "A096",
+  "type": "answerable",
+  "question": "How long is the notice period after probation?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "60 days"
+   ]
+  ]
+ },
+ {
+  "id": "A097",
+  "type": "answerable",
+  "question": "How long is the notice period during probation?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "15 days"
+   ]
+  ]
+ },
+ {
+  "id": "A098",
+  "type": "answerable",
+  "question": "How long is the notice period for senior management?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "90 days"
+   ]
+  ]
+ },
+ {
+  "id": "A099",
+  "type": "answerable",
+  "question": "How many days of the notice period can be bought out?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "30 days"
+   ]
+  ]
+ },
+ {
+  "id": "A100",
+  "type": "answerable",
+  "question": "When is the exit interview held?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "last week"
+   ]
+  ]
+ },
+ {
+  "id": "A101",
+  "type": "answerable",
+  "question": "Within how many days is the full and final settlement paid?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "45 days"
+   ]
+  ]
+ },
+ {
+  "id": "A102",
+  "type": "answerable",
+  "question": "Within how many working days is the experience letter issued?",
+  "gold_pages": [
+   17
+  ],
+  "expected": [
+   [
+    "7 working days",
+    "seven working days"
+   ]
+  ]
+ },
+ {
+  "id": "A103",
+  "type": "answerable",
+  "question": "Within how many working days is a grievance acknowledged?",
+  "gold_pages": [
+   18
+  ],
+  "expected": [
+   [
+    "2 working days",
+    "two working days"
+   ]
+  ]
+ },
+ {
+  "id": "A104",
+  "type": "answerable",
+  "question": "Within how many working days are most grievances resolved?",
+  "gold_pages": [
+   18
+  ],
+  "expected": [
+   [
+    "15 working days"
+   ]
+  ]
+ },
+ {
+  "id": "A105",
+  "type": "answerable",
+  "question": "When does the Grievance Committee meet?",
+  "gold_pages": [
+   18
+  ],
+  "expected": [
+   [
+    "first Monday"
+   ]
+  ]
+ },
+ {
+  "id": "A106",
+  "type": "answerable",
+  "question": "How can an anonymous grievance be submitted?",
+  "gold_pages": [
+   18
+  ],
+  "expected": [
+   [
+    "feedback form"
+   ]
+  ]
+ },
+ {
+  "id": "A107",
+  "type": "answerable",
+  "question": "For how many years are grievance records kept?",
+  "gold_pages": [
+   18
+  ],
+  "expected": [
+   [
+    "5 years",
+    "five years"
+   ]
+  ]
+ },
+ {
+  "id": "A108",
+  "type": "answerable",
+  "question": "Where is free parking available for employees?",
+  "gold_pages": [
+   19
+  ],
+  "expected": [
+   [
+    "Basement 2"
+   ]
+  ]
+ },
+ {
+  "id": "A109",
+  "type": "answerable",
+  "question": "What are the cafeteria timings?",
+  "gold_pages": [
+   19
+  ],
+  "expected": [
+   [
+    "3:30"
+   ]
+  ]
+ },
+ {
+  "id": "A110",
+  "type": "answerable",
+  "question": "How much does a subsidised lunch cost?",
+  "gold_pages": [
+   19
+  ],
+  "expected": [
+   [
+    "Rs. 60",
+    "60 per"
+   ]
+  ]
+ },
+ {
+  "id": "A111",
+  "type": "answerable",
+  "question": "On which floor is the gym in the Pune office?",
+  "gold_pages": [
+   19
+  ],
+  "expected": [
+   [
+    "4th"
+   ]
+  ]
+ },
+ {
+  "id": "A112",
+  "type": "answerable",
+  "question": "Are pets allowed in the office?",
+  "gold_pages": [
+   19
+  ],
+  "expected": [
+   [
+    "not allowed",
+    "no"
+   ]
+  ]
+ },
+ {
+  "id": "A113",
+  "type": "answerable",
+  "question": "How far ahead can meeting rooms be booked?",
+  "gold_pages": [
+   19
+  ],
+  "expected": [
+   [
+    "14 days"
+   ]
+  ]
+ },
+ {
+  "id": "A114",
+  "type": "answerable",
+  "question": "How often are fire drills held?",
+  "gold_pages": [
+   20
+  ],
+  "expected": [
+   [
+    "6 months",
+    "six months"
+   ]
+  ]
+ },
+ {
+  "id": "A115",
+  "type": "answerable",
+  "question": "Which extension should be called in an emergency?",
+  "gold_pages": [
+   20
+  ],
+  "expected": [
+   [
+    "100"
+   ]
+  ]
+ },
+ {
+  "id": "A116",
+  "type": "answerable",
+  "question": "Where is the assembly point for evacuations?",
+  "gold_pages": [
+   20
+  ],
+  "expected": [
+   [
+    "East Lot"
+   ]
+  ]
+ },
+ {
+  "id": "A117",
+  "type": "answerable",
+  "question": "Where are the first-aid kits located?",
+  "gold_pages": [
+   20
+  ],
+  "expected": [
+   [
+    "lift"
+   ]
+  ]
+ },
+ {
+  "id": "A118",
+  "type": "answerable",
+  "question": "Within how many hours must workplace injuries be reported?",
+  "gold_pages": [
+   20
+  ],
+  "expected": [
+   [
+    "24 hours"
+   ]
+  ]
+ },
+ {
+  "id": "A119",
+  "type": "answerable",
+  "question": "How many trained fire wardens does each floor have?",
+  "gold_pages": [
+   20
+  ],
+  "expected": [
+   [
+    "2 trained",
+    "two trained",
+    "2 fire",
+    "two fire",
+    "2 "
+   ]
+  ]
+ },
+ {
+  "id": "M001",
+  "type": "multi_page",
+  "question": "How many days of annual leave do I get, and how many days of paid sick leave?",
+  "gold_pages": [
+   3,
+   4
+  ],
+  "expected": [
+   [
+    "24 days",
+    "24 paid days"
+   ],
+   [
+    "12 days",
+    "12 paid"
+   ]
+  ]
+ },
+ {
+  "id": "M002",
+  "type": "multi_page",
+  "question": "What is the daily meal allowance during travel and the reimbursement limit for client meals?",
+  "gold_pages": [
+   9,
+   8
+  ],
+  "expected": [
+   [
+    "900"
+   ],
+   [
+    "1,800"
+   ]
+  ]
+ },
+ {
+  "id": "M003",
+  "type": "multi_page",
+  "question": "How many weeks of maternity leave are given and how many public holidays does the company observe?",
+  "gold_pages": [
+   5,
+   6
+  ],
+  "expected": [
+   [
+    "26 weeks"
+   ],
+   [
+    "14"
+   ]
+  ]
+ },
+ {
+  "id": "M004",
+  "type": "multi_page",
+  "question": "What is the yearly learning budget and after how many years are laptops replaced?",
+  "gold_pages": [
+   15,
+   10
+  ],
+  "expected": [
+   [
+    "40,000"
+   ],
+   [
+    "4 years",
+    "four years"
+   ]
+  ]
+ },
+ {
+  "id": "M005",
+  "type": "multi_page",
+  "question": "What is the base health insurance cover and in which month is the annual bonus paid?",
+  "gold_pages": [
+   16,
+   14
+  ],
+  "expected": [
+   [
+    "5,00,000",
+    "500,000",
+    "5 lakh"
+   ],
+   [
+    "May"
+   ]
+  ]
+ },
+ {
+  "id": "M006",
+  "type": "multi_page",
+  "question": "How much is the creche allowance and how long is the notice period during probation?",
+  "gold_pages": [
+   5,
+   17
+  ],
+  "expected": [
+   [
+    "6,000"
+   ],
+   [
+    "15 days"
+   ]
+  ]
+ },
+ {
+  "id": "U001",
+  "type": "unanswerable",
+  "question": "What is the bereavement leave policy?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U002",
+  "type": "unanswerable",
+  "question": "What is the dress code in the office?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U003",
+  "type": "unanswerable",
+  "question": "Is there a stock option plan for employees?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U004",
+  "type": "unanswerable",
+  "question": "How much is the relocation allowance?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U005",
+  "type": "unanswerable",
+  "question": "What is the name of the CEO of Northwind?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U006",
+  "type": "unanswerable",
+  "question": "Is there a pension plan for employees?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U007",
+  "type": "unanswerable",
+  "question": "Does the company pay tuition fees for employees' children?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "U008",
+  "type": "unanswerable",
+  "question": "Is there a sabbatical policy?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "I001",
+  "type": "irrelevant",
+  "question": "What is the capital of France?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "I002",
+  "type": "irrelevant",
+  "question": "Who won the football world cup in 2018?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "I003",
+  "type": "irrelevant",
+  "question": "How do I bake a chocolate cake?",
+  "gold_pages": [],
+  "expected": []
+ },
+ {
+  "id": "I004",
+  "type": "irrelevant",
+  "question": "Write a poem about the ocean.",
+  "gold_pages": [],
+  "expected": []
+ }
+]

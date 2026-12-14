@@ -1,0 +1,16 @@
+# Secrets (NEVER upload these)
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data (vector database and uploaded PDFs)
+data/
+
+# OS / editor files
+.DS_Store
+.vscode/
